@@ -1,0 +1,273 @@
+<ModifierDefs><List>
+	<Modifier Name="Gong_Chaos_Esoterica_01" Type="Normal">
+		<DisplayName>混元功</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>2,2,2,2,2</BaseFive>
+		<Skills>
+			<li Name="Qi" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="LingAbsorbSpeed" AddP="5000"/>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="3"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_02" Type="Normal">
+		<DisplayName>御空輕靈</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+		<li Name="FightSkill" Level="20"/>
+		<li Name="Fabao" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="1.5"/> 
+			<li Name="WorldMapFlySpeedAddP" AddV="20"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_03" Type="Normal">
+		<DisplayName>五行纵横</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Fight" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-0.75"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-0.75"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="4"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_04" Type="Normal">
+		<DisplayName>破繭重生</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="500"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="5"/>
+			<li Name="NutritionConsumeConstant" AddP="5"/>
+			<li Name="NutritionToJingYuanK" AddP="0.5"/>
+			<li Name="NutritionWaterAutoRecover" AddV="5"/>
+			<!--提高耐寒能力-->
+			<li Name="ComfyTMin" AddV="-100"/>
+			<li Name="ToleranceTMin" AddV="-100"/>
+			<!--提高耐热能力-->
+			<li Name="ComfyTMax" AddV="200"/>
+			<li Name="ToleranceTMax" AddV="2000"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_05" Type="Normal">
+		<DisplayName>混元聖地</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="LingAbsorbSpeed" AddP="5000"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="5"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="200"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="100"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="100"/>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="1"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-0.75"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-0.75"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="4"/>
+			
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_06" Type="Normal">
+		<DisplayName>否极泰来</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="AbilityLvAddV" AddV="-50"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_07" Type="Normal">
+		<DisplayName>紫星河</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>2,2,2,2,2</BaseFive>
+		<Skills>
+			<li Name="Fight" LevelOver="5"/>
+			<li Name="Qi" LevelOver="10"/>
+			<li Name="Fabao" LevelOver="5"/>
+			<li Name="FightSkill" LevelOver="20"/>
+			<li Name="Barrier" LevelOver="5"/>
+			<li Name="Medicine" LevelOver="5"/>
+			<li Name="Manual" LevelOver="5"/>
+			<li Name="Zhen" LevelOver="5"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_FabaoNum" AddV="5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_Perception" Type="Normal">
+		<DisplayName>一元夢</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<NoFog>1</NoFog>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddP="2000"/>
+			<li Name="FatigueConsumeConstant" AddV="-10"/>
+			<li Name="FabaoMake_SpeedAddV" AddV="50"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="10"/>
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="20"/>
+			<li Name="FabaoMake_QualityAddV" AddV="10"/>
+			<li Name="FabaoMake_TwelveRateChance" AddP="100"/>
+			<li Name="PainTolerance" AddV="10"/>
+			<li Name="HappyConsumeConstant" AddV="-10"/>
+			<li Name="MindStateBaseValue" AddV="100"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_FabaoMake1" Type="Normal">
+		<DisplayName>混元自在煉器訣</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="FabaoMake_SpeedAddV" AddV="50"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="10"/>
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="20"/>
+			<li Name="FabaoMake_QualityAddV" AddV="10"/>
+			<li Name="FabaoMake_TwelveRateChance" AddP="100"/>
+		</Properties>
+	</Modifier>
+
+	
+	<Modifier Name="Gong_Chaos_Esoterica_Jin" Type="Normal">
+		<DisplayName>金浮屠</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,0,0</BaseFive>
+		<Skills>
+			<li Name="Fabao" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="20"/>
+			<li Name="MaxAge" AddV="500"/>
+			<li Name="ToleranceTMin" AddV="-270"/>
+			<li Name="ToleranceTMax" AddV="1200"/>
+			
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_Mu" Type="Normal">
+		<DisplayName>眾生林</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,0,0,0</BaseFive>
+		<Skills>
+			<li Name="Manual" Level="20"/>
+			<li Name="Zhen" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="WaterConsumeConstant" AddP="-10"/>
+			<li Name="NutritionConsumeConstant" AddP="8"/>
+			<li Name="NutritionWaterAutoRecover" AddV="2"/>
+			<li Name="NutritionToJingYuanK" AddV="0.025"/>
+			<li Name="MaxAge" AddV="1000"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_Shui" Type="Normal">
+		<DisplayName>琉璃海</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,1,0,0</BaseFive>
+		<Skills>
+			<li Name="SocialContact" Level="20"/>
+			<li Name="Art" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="200"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="100"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="100"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="2"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2"/>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_Huo" Type="Normal">
+		<DisplayName>萬獄炎</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,1,0</BaseFive>
+		<Skills>
+			<li Name="FightSkill" Level="20"/>
+			<li Name="Medicine" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-0.2"/> 
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_Chaos_Esoterica_Tu" Type="Normal">
+		<DisplayName>通天峰</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Skills>
+			<li Name="Barrier" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="8"/>
+			<li Name="NutritionConsumeConstant" AddP="12"/>
+			<li Name="NutritionWaterAutoRecover" AddV="3"/>
+		</Properties>
+	</Modifier>
+	
+		<Modifier Name="Gong_Chaos_Esoterica_YouCui" Type="Normal">
+		<DisplayName>紫星河</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>2,2,2,2,2</BaseFive>
+		<Skills>
+			<li Name="Qi" LevelOver="10"/>
+			<li Name="FightSkill" LevelOver="20"/>
+			<li Name="Barrier" LevelOver="5"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-0.2"/> 
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="8"/>
+			<li Name="NutritionConsumeConstant" AddP="12"/>
+			<li Name="NutritionWaterAutoRecover" AddV="3"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="20"/>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+		</Properties>
+	</Modifier> 
+</List></ModifierDefs>
